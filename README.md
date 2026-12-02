@@ -1,5 +1,5 @@
 <h1 align="center">Hi there, I'm JLeizy <span style="color:#e83e8c">//</span></h1>
-<h3 align="center">> Student developer exploring Full-stack_</h3>
+<h3 align="center">> Student developer exploring Full-stack</h3>
 
 <br/>
 
